@@ -6,7 +6,15 @@
   <title>DOT Digital Group — EdTech</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    rel="preload"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    as="style"
+    onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  </noscript>
+  <link rel="preload" as="image" href="assets/d602401d43fb8bb258bc87f2e9368311b33e0360.png" fetchpriority="high">
   <link rel="stylesheet" href="css/reset.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -14,7 +22,7 @@
   <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
   <header class="hero" role="banner">
     <div class="hero__bg" aria-hidden="true">
-      <img class="hero__bg-waves" src="assets/hero-bg-waves.svg" alt="" width="1280" height="744" decoding="async">
+      <img class="hero__bg-waves" src="assets/hero-bg-waves.svg" alt="" width="1280" height="744" decoding="async" fetchpriority="low">
     </div>
     <div class="page-shell hero__shell">
       <div class="hero__grid">

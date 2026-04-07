@@ -44,6 +44,9 @@ export function initSlider(root) {
     img.width = item.width;
     img.height = item.height;
     img.loading = item.loading;
+    if (item.loading === "eager") {
+      img.fetchPriority = "high";
+    }
     li.appendChild(img);
     track.appendChild(li);
     return li;
